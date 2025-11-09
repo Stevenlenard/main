@@ -116,7 +116,7 @@
                     <h3>Send us a Message</h3>
                     <p>We'll get back to you as soon as possible.</p>
                     
-                    <form action="contact.php" method="POST">
+                    <form action="send-email.php" method="POST">
                         <div class="form-group">
                             <label for="name">Full Name</label>
                             <input type="text" id="name" name="name" placeholder="Enter your name" required>
